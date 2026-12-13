@@ -1,6 +1,6 @@
 <p align="center">
-  <a href="https://thugg.lol">
-    <img src="https://thugg.lol/og-image.png" alt="thugg.lol" width="100%">
+  <a href="https://thugg.org">
+    <img src="https://thugg.org/og-image.png" alt="thugg.org" width="100%">
   </a>
 </p>
 
@@ -11,9 +11,9 @@
 </p>
 
 <p align="center">
-  <a href="https://thugg.lol"><img src="https://img.shields.io/badge/website-thugg.lol-8b5cf6?style=for-the-badge&labelColor=0b0614" alt="Website"></a>
+  <a href="https://thugg.org"><img src="https://img.shields.io/badge/website-thugg.lol-8b5cf6?style=for-the-badge&labelColor=0b0614" alt="Website"></a>
   <a href="https://discord.gg/4UK6RmdfWh"><img src="https://img.shields.io/badge/discord-join%20us-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=0b0614" alt="Discord"></a>
-  <a href="https://thugg.lol/status"><img src="https://img.shields.io/badge/status-live-22c55e?style=for-the-badge&labelColor=0b0614" alt="Status"></a>
+  <a href="https://thugg.org/status"><img src="https://img.shields.io/badge/status-live-22c55e?style=for-the-badge&labelColor=0b0614" alt="Status"></a>
 </p>
 
 ---
@@ -31,25 +31,25 @@
 
 ### ✦ Get started
 
-1. Claim your handle at **[thugg.lol/register](https://thugg.lol/register)**
+1. Claim your handle at **[thugg.org/register](https://thugg.org/register)**
 2. Design your page in the editor
-3. Share one link — `thugg.lol/yourname`
+3. Share one link — `thugg.org/yourname`
 
 ### ✦ Plans
 
 The page is **free forever**. **Premium** and **Creator** are one-time payments for lifetime access — nothing renews and there is nothing to cancel. Premium can also be unlocked through referrals.
 
-Compare everything on the **[pricing page](https://thugg.lol/pricing)**.
+Compare everything on the **[pricing page](https://thugg.org/pricing)**.
 
 ### ✦ Explore
 
-[Website](https://thugg.lol) · [Pricing](https://thugg.lol/pricing) · [Leaderboard](https://thugg.lol/leaderboard) · [Market](https://thugg.lol/market) · [Help center](https://thugg.lol/help) · [Status](https://thugg.lol/status) · [Discord](https://discord.gg/4UK6RmdfWh)
+[Website](https://thugg.org) · [Pricing](https://thugg.org/pricing) · [Leaderboard](https://thugg.org/leaderboard) · [Market](https://thugg.org/market) · [Help center](https://thugg.org/help) · [Status](https://thugg.org/status) · [Discord](https://discord.gg/4UK6RmdfWh)
 
 ### ✦ Support
 
-Questions or feedback — join our [Discord](https://discord.gg/4UK6RmdfWh) or email **support@thugg.lol**.
-Found a security issue? Please report it privately to **support@thugg.lol** instead of posting it publicly.
+Questions or feedback — join our [Discord](https://discord.gg/4UK6RmdfWh) or email **support@thugg.org**.
+Found a security issue? Please report it privately to **support@thugg.org** instead of posting it publicly.
 
 <p align="center">
-  <sub>© thugg.lol · <a href="https://thugg.lol/terms">Terms</a> · <a href="https://thugg.lol/privacy">Privacy</a></sub>
+  <sub>© thugg.org · <a href="https://thugg.org/terms">Terms</a> · <a href="https://thugg.org/privacy">Privacy</a></sub>
 </p>
